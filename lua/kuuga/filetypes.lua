@@ -14,5 +14,6 @@ vim.filetype.add({
 	},
 	pattern = {
 		["compose%.ya?ml"] = "yaml.docker-compose",
+		["%.cursor/.*/.*%.mdc"] = "markdown",
 	},
 })
