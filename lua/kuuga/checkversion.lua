@@ -1,5 +1,5 @@
 local version = require("vim.version")
-local minimal_version = "^0.12"
+local minimal_version = "^0.13"
 
 if not version.range(minimal_version):has(version()) then
 	vim.api.nvim_echo({
